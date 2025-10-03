@@ -23,10 +23,11 @@ export default class TodoList
         idCount++;
     }
 
-    remove(indexToBeRemoved)
+    remove(id)
     {
-        let index = listOfTodos.indexOf(indexToBeRemoved);
-        listOfTodos.splice(index);
+        var todo = listOfTodos.find(x => x.id == id);
+        var index = listOfTodos.indexOf(todo);
+        listOfTodos.splice(index, 1);
     }
 
     check(index)
